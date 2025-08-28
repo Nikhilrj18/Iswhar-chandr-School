@@ -1,0 +1,226 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: "Itim", cursive;
+    font-weight: 400;
+    font-style: normal;
+    
+}
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #333;
+    color: white;
+    padding: 10px 20px;
+  }
+  .school-logo {
+ 
+  }
+  .school-logo > img {
+    border-radius: 30px;
+    width: 70px;
+    object-fit: cover;
+    height: 64px;
+  }
+  .menu {
+    display: flex;
+    gap: 15px;
+  }
+  .menu a {
+    color: white;
+    text-decoration: none;
+    padding: 5px 10px;
+    transition: background 0.3s;
+  }
+  .menu a:hover {
+    background-color: #555;
+    border-radius: 5px;
+  }
+  .menu-toggle {
+    display: none;
+    cursor: pointer;
+    font-size: 1.5em;
+  }
+  @media (max-width: 768px) {
+    .menu {
+      display: none;
+      flex-direction: column;
+      flex-direction: column;
+      background-color: #555;
+      width: 97%;
+      position: absolute;
+      top: 87px;
+      height: 94vh;
+      transition-delay: 0.5sec;
+      padding: 10px 0;
+      border-end-start-radius: 53px;
+    }
+    .menu a {
+      text-align: center;
+    }
+    .menu.active {
+      display: flex;
+    }
+    .menu-toggle {
+      display: block;
+    }
+  }
+  
+.page1{
+    width: 100%;
+    height: 100vh;
+   background-image: url(../img/about\ img.png);
+   background-size: cover;
+   
+    
+}
+.heading{
+ align-content: center;
+   justify-items: end;
+    height: 100vh;
+
+}
+.page2-about{
+display: flex;
+margin-top: 15px;
+}
+.about-img{
+width: 45%;
+}
+.about-img img{
+width: 299px;
+}
+.about-text{
+width: 50%;
+margin-top: 20px;
+line-height: 27px;
+}
+
+@media (max-width: 700px) {
+.page2-about {
+    display: block;
+}
+.about-img{
+    width: 100%;
+}
+.about-img img{
+width: 255px;
+}
+.about-text{
+    width: 96%;
+    margin: 0px 8px;
+}
+}
+
+
+.page3{
+    width: 100%;
+}
+.btn{
+   
+    display: flex
+;
+    justify-content: space-around;
+}
+.btn > img{
+    width: 135px;
+}
+
+@media (max-width: 768px) {
+.btn{
+    display: block;
+    text-align: center;
+}
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.last-page {
+}
+.footer-page {
+  width: 100%;
+  display: grid;
+
+  grid-template-columns: repeat(4, 1fr);
+
+  color: #ffff;
+  background-color: rgba(255, 151, 99, 1);
+}
+
+.logo-footer > img {
+  width: 100px;
+  margin-top: 10px;
+  
+}
+
+.footer{
+
+  width: 95%;
+  margin: 20px 0px;
+}
+
+.footer > a {
+ text-decoration: none;
+  color: #ffffff;
+  margin: 10px 0px;
+  cursor: pointer;
+}
+
+.footer h3 {
+  width: 100px;
+  border-bottom-style: solid;
+}
+hr {
+  background-color: #ffffff;
+  /* color: aqua; */
+  width: 97%;
+  height: 1px;
+}
+.copyright {
+  align-items: center;
+  display: flex;
+  justify-content: space-between;
+  background-color: rgba(255, 151, 99, 1);
+}
+
+@media (max-width: 500px) {
+  .footer-page {
+    padding-left: 6px;
+    width: 98%;
+    display: grid;
+  
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
